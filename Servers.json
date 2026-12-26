@@ -1,0 +1,85 @@
+
+{
+  "servers": [
+    {
+      "name": "iLoader Mac ADI",
+      "address": "https://ani.iloader.app"
+    },
+    {
+      "name": "StikStore",
+      "address": "https://ani.stikstore.app"
+    },
+    {
+      "name": "StikStore 2",
+      "address": "https://ani2.stikstore.app"
+    },
+    {
+      "name": "StikStore 3",
+      "address": "https://ani3.stikstore.app"
+    },
+    {
+      "name": "SideStore",
+      "address": "https://ani.sidestore.io"
+    },
+    {
+      "name": "SideStore App",
+      "address": "https://ani.sidestore.app"
+    },
+    {
+      "name": "SideStore Zip",
+      "address": "https://ani.sidestore.zip"
+    },
+    {
+      "name": "SideStore XYZ",
+      "address": "https://ani.846969.xyz"
+    },
+    {
+      "name": "nythepegasus",
+      "address": "https://ani.npeg.us"
+    },
+    {
+      "name": "Macley",
+      "address": "http://5.249.163.88:6969"
+    },
+    {
+      "name": "WesleyBryie",
+      "address": "https://ani.wesbryie.com"
+    },
+    {
+      "name": "SeasiDev",
+      "address": "https://anisette.seasi.dev"
+    },
+    {
+      "name": "SteX",
+      "address": "https://ani.xu30.top"
+    },
+    {
+      "name": "owoellen",
+      "address": "https://ani.owoellen.rocks"
+    },
+    {
+      "name": "iDH Server",
+      "address": "https://ani.idevicehacked.com"
+    },
+    {
+      "name": "neoarz",
+      "address": "https://ani.neoarz.xyz"
+    },
+    {
+      "name": "pythonplayer123",
+      "address": "https://ani3server.fly.dev"
+    },
+    {
+      "name": "StikTech",
+      "address": "https://ani.stik.tech"
+    },
+    {
+      "name": "Realmzer",
+      "address": "https://anisette.realmzer.xyz/"
+    },
+    {
+      "name": "andromeda",
+      "address": "https://sidestore.cxco.ca"
+    }
+  ]
+}
